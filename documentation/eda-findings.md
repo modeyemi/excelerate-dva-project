@@ -463,11 +463,3 @@ The initial EDA identified several data quality issues across the three datasets
 4. Some ID columns contain extra spaces and inconsistent formatting.
 5. The registration table has date and lead time issues that need further investigation.
 6. The original imported tables have been preserved without changes during EDA.
-
-## 7. Next Stage
-
-The next stage of the project is data cleaning and preparation.
-
-The cleaning process will address the identified issues, standardize formats and categories, investigate unusual values, and prepare the datasets for integration and further SQL analysis.
-
-The original imported tables will remain unchanged, while cleaned versions will be created separately.
