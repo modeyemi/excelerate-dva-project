@@ -23,6 +23,8 @@ The project follows the data analytics process, from initial data exploration an
 - **Microsoft Excel:** Initial review and inspection of the provided datasets.
 - **PostgreSQL:** Data storage, cleaning, integration, and analysis.
 - **SQL:** Data exploration and querying.
+- **Supabase:** Cloud platform used to host the PostgreSQL database.
+- **pgAdmin 4:** Database administration and SQL query management.
 - **Looker Studio:** Dashboard development and data visualization.
 - **GitHub:** Version control and project documentation.
 
