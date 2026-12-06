@@ -111,7 +111,7 @@ The column contains 14 raw values, although they represent seven faculties.
 Some values have additional spaces. For example:
 
 - `Chaifetz School of Business`
-- ` Chaifetz School of Business `
+- `  Chaifetz School of Business `
 
 Similar variations were found across the other faculty names.
 
