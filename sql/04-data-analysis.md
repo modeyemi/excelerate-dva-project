@@ -4,7 +4,7 @@
 
 This stage involved analyzing the integrated dataset using SQL in PostgreSQL. The analysis examined learner demographics, program characteristics, signup activity, application statuses, and completion outcomes.
 
-The analysis used the `excelerate_integrated_dataset` table, which contains 36,998 enrollment records and 26 columns.
+The analysis used the `excelerate_integrated_dataset` table, which contains 36,998 enrollment records and 25 columns.
 
 ## Dataset Overview
 
