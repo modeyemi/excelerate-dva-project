@@ -9,7 +9,7 @@ The integration used `registration_enrollments_clean` as the main table and join
 
 Before joining, the identifiers were normalized to account for differences in prefixes, suffixes, and capitalization.
 
-The final table was named `excelerate_integrated_dataset` to preserve the existing `integrated_dataset` table.
+The final table was named `excelerate_integrated_dataset`.
 
 ## 1. Validate Learner ID Uniqueness
 
